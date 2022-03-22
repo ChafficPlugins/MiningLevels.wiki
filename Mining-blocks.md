@@ -1,4 +1,3 @@
-# Mining blocks
 MiningLevels makes it too easy to configure which blocks have which properties.  
 
 ## General structure
