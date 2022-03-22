@@ -18,12 +18,12 @@ A level is defined as follows:
 Persons who know json should understand this relatively easily. All others should always copy the inner object in the braces and adapt it.    
 ## Properties  
 **name**: The display name of each level.    
-**ordinal**: The number of the level. Starting at zero. Means that level 1 is ordinal: 0.
-**nextLevelXP**: XP needed to reach the next level.
-**instantBreakProbability**: The probability, a player at this level, will break a block instantly.
-**extraOreProbability**: The probability, extra ores will drop, once a player breaks a block.
-**maxExtraOre**: The maximum amount of dropped extra ores.
-**hasteLevel**: The level of haste effect a player gets, whenever he tries to break a mining block.
+**ordinal**: The number of the level. Starting at zero. Means that level 1 is ordinal: 0.    
+**nextLevelXP**: XP needed to reach the next level.    
+**instantBreakProbability**: The probability, a player at this level, will break a block instantly.    
+**extraOreProbability**: The probability, extra ores will drop, once a player breaks a block.    
+**maxExtraOre**: The maximum amount of dropped extra ores.    
+**hasteLevel**: The level of haste effect a player gets, whenever he attempts to break a mining block.    
 ## Adding more levels.
 To add a new mining level, just add a new element as shown in the following.
 ```json
@@ -48,4 +48,4 @@ To add a new mining level, just add a new element as shown in the following.
   }
 ]
 ```
-Each level needs to be separated by a comma. They needed to be sorted by ordinal!
+Each level needs to be separated by a comma. They must be sorted by ordinal!
