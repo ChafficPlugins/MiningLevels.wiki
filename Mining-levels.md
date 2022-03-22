@@ -1,45 +1,51 @@
-MiningLevels makes it too easy to configure which blocks have which properties.  
+In MiningLevels, players level up by mining blocks to gain XP. The levels are defined in the `config/mininglevels.json` file and must be in sorted order. So from the first to the last level.
 
 ## General structure
-A block is defined as follows:
+A level is defined as follows:
 ```json
 [
   {
-    "materials": [
-      "DEEPSLATE_REDSTONE_ORE",
-      "REDSTONE_ORE"
-    ],
-    "xp": 1,
-    "minLevel": 0
+    "name": "1",
+    "nextLevelXP": 100,
+    "ordinal": 0,
+    "instantBreakProbability": 0.0,
+    "extraOreProbability": 0.0,
+    "maxExtraOre": 0.0,
+    "hasteLevel": 0
   }
 ]
 ```
 Persons who know json should understand this relatively easily. All others should always copy the inner object in the braces and adapt it.    
-## Properties
-You can adjust xp and the minimum level required to mine.    
-**xp** An amount higher than 0 that a player receives if he destructs the specified block.    
-**minLevel** The level a player needs to be at least to mine the block. If every player should be able to mine it, just set this to 0.
-**materials** One or more names of materials in the format from [this](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) page. Only blocks are allowed.
-## Adding more blocks.
-To add a new mining block, just add a new element as shown in the following.
+## Properties  
+**name**: The display name of each level.    
+**ordinal**: The number of the level. Starting at zero. Means that level 1 is ordinal: 0.
+**nextLevelXP**: XP needed to reach the next level.
+**instantBreakProbability**: The probability, a player at this level, will break a block instantly.
+**extraOreProbability**: The probability, extra ores will drop, once a player breaks a block.
+**maxExtraOre**: The maximum amount of dropped extra ores.
+**hasteLevel**: The level of haste effect a player gets, whenever he tries to break a mining block.
+## Adding more levels.
+To add a new mining level, just add a new element as shown in the following.
 ```json
 [
   {
-    "materials": [
-      "DEEPSLATE_REDSTONE_ORE",
-      "REDSTONE_ORE"
-    ],
-    "xp": 1,
-    "minLevel": 0
+    "name": "1",
+    "nextLevelXP": 100,
+    "ordinal": 0,
+    "instantBreakProbability": 0.0,
+    "extraOreProbability": 0.0,
+    "maxExtraOre": 0.0,
+    "hasteLevel": 0
   },
   {
-    "materials": [
-      "DEEPSLATE_LAPIS_ORE",
-      "LAPIS_ORE"
-    ],
-    "xp": 1,
-    "minLevel": 3
+    "name": "2",
+    "nextLevelXP": 300,
+    "ordinal": 1,
+    "instantBreakProbability": 5.0,
+    "extraOreProbability": 10.0,
+    "maxExtraOre": 0.0,
+    "hasteLevel": 0
   }
 ]
 ```
-Each block needs to be separated by a comma.
+Each level needs to be separated by a comma. They needed to be sorted by ordinal!
