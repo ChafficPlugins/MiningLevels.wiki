@@ -22,3 +22,25 @@ You can adjust xp and the minimum level required to mine.
 **minLevel** The level a player needs to be at least to mine the block. If every player should be able to mine it, just set this to 0.
 **materials** One or more names of materials in the format from [this](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) page. Only blocks are allowed.
 ## Adding more blocks.
+To add a new mining block, just add a new element as shown in the following.
+```json
+[
+  {
+    "materials": [
+      "DEEPSLATE_REDSTONE_ORE",
+      "REDSTONE_ORE"
+    ],
+    "xp": 1,
+    "minLevel": 0
+  },
+  {
+    "materials": [
+      "DEEPSLATE_LAPIS_ORE",
+      "LAPIS_ORE"
+    ],
+    "xp": 1,
+    "minLevel": 3
+  }
+]
+```
+Each block needs to be separated by a comma.
