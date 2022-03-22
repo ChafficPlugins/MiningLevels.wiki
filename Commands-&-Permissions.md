@@ -1,5 +1,3 @@
-# Commands
-
 ## Levelcommands
 **/ml setlevel <player> <level>**    
 Desc: Set the mining level of a player    
@@ -11,7 +9,13 @@ Permission: mininglevels.setxp
     
 **/ml level <player>**    
 Desc: Shows the mining level of a player 
-Permission: mininglevels.level    
+Permission: mininglevels.level      
+    
+**/ml self**    
+Desc: Shows your mining level and mining xp 
+Permission: none    
+    
+## Plugin commands
     
 **/ml reload**    
 Desc: Reloads MiningLevels 
@@ -19,9 +23,4 @@ Permission: mininglevels.reload
     
 **/ml info**    
 Desc: Shows some information about MiningLevels 
-Permission: none    
-    
-**/ml self**    
-Desc: Shows your mining level and mining xp 
-Permission: none    
-    
+Permission: none  
