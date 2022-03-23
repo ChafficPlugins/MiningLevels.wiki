@@ -1,4 +1,9 @@
-## Levelcommands
+## Reward commands
+**/mr or /miningrewards**    
+Desc: Claim mininglevel rewards    
+Permission: none  
+
+## Level commands
 **/ml setlevel <player> <level>**    
 Desc: Set the mining level of a player    
 Permission: mininglevels.setlevel    
@@ -11,7 +16,7 @@ Permission: mininglevels.setxp
 Desc: Shows the mining level of a player    
 Permission: mininglevels.level      
     
-**/ml self**    
+**/ml or /ml self**    
 Desc: Shows your mining level and mining xp    
 Permission: none    
     
