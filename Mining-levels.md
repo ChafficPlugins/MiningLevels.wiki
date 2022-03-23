@@ -11,7 +11,16 @@ A level is defined as follows:
     "instantBreakProbability": 0.0,
     "extraOreProbability": 0.0,
     "maxExtraOre": 0.0,
-    "hasteLevel": 0
+    "hasteLevel": 0,
+    "commands": [
+      "say Congrats :)"
+    ],
+    "rewards": [
+      {
+        "type": "DIAMOND",
+        "amount": 10
+      }
+    ]
   }
 ]
 ```
@@ -23,7 +32,15 @@ Persons who know json should understand this relatively easily. All others shoul
 **instantBreakProbability**: The probability, a player at this level, will break a block instantly.    
 **extraOreProbability**: The probability, extra ores will drop, once a player breaks a block.    
 **maxExtraOre**: The maximum amount of dropped extra ores.    
-**hasteLevel**: The level of haste effect a player gets, whenever he attempts to break a mining block.    
+**hasteLevel**: The level of haste effect a player gets, whenever he attempts to break a mining block.     
+**commands**: Commands that will be called, when the player claims his reward for this level.    
+**rewards**: rewards need to be structured like the following and separated by a comma. The minimum information provided about a reward is the type. The type has to be one out of [this list.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+```json
+      {
+        "type": "DIAMOND",
+        "amount": 10
+      }
+```
 ## Adding more levels.
 To add a new mining level, just add a new element as shown in the following.
 ```json
@@ -35,7 +52,16 @@ To add a new mining level, just add a new element as shown in the following.
     "instantBreakProbability": 0.0,
     "extraOreProbability": 0.0,
     "maxExtraOre": 0.0,
-    "hasteLevel": 0
+    "hasteLevel": 0,
+    "commands": [
+      "say wow, next level :)"
+    ],
+    "rewards": [
+      {
+        "type": "DIAMOND",
+        "amount": 10
+      }
+    ]
   },
   {
     "name": "2",
@@ -44,7 +70,9 @@ To add a new mining level, just add a new element as shown in the following.
     "instantBreakProbability": 5.0,
     "extraOreProbability": 10.0,
     "maxExtraOre": 0.0,
-    "hasteLevel": 0
+    "hasteLevel": 0,
+    "commands": [],
+    "rewards": []
   }
 ]
 ```
