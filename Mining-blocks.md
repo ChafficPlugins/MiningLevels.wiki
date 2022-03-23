@@ -1,4 +1,4 @@
-MiningLevels makes it too easy to configure which blocks have which properties.  
+MiningLevels makes it too easy to configure which blocks have which properties. All levels can be found in `config/levels.json`  
 
 ## General structure
 A block is defined as follows:
