@@ -24,6 +24,7 @@ Permission: none
 **/ml leveleditor**    
 Desc: Opens the level editor    
 Permissions: mininglevels.editor    
+    
 **/ml blockeditor**    
 Desc: Opens the block editor    
 Permissions: mininglevels.editor    
