@@ -20,6 +20,14 @@ Permission: mininglevels.level
 Desc: Shows your mining level and mining xp    
 Permission: none    
     
+## Editor commands
+**/ml leveleditor**    
+Desc: Opens the level editor    
+Permissions: mininglevels.editor    
+**/ml blockeditor**    
+Desc: Opens the block editor    
+Permissions: mininglevels.editor    
+
 ## Plugin commands
     
 **/ml reload**    
