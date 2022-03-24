@@ -1,4 +1,5 @@
-MiningLevels makes it too easy to configure which blocks have which properties. All levels can be found in `config/levels.json`.  
+MiningLevels makes it too easy to configure which blocks have which properties. All levels can be found in `config/levels.json`.    
+**You should always use the ingame [level editor](https://github.com/ChafficPlugins/MiningLevels/wiki/Commands-%26-Permissions/_edit#editor-commands) to edit levels.**
 
 ## General structure
 A block is defined as follows:
