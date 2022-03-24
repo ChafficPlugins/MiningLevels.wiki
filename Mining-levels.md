@@ -33,8 +33,8 @@ Persons who know json should understand this relatively easily. All others shoul
 **extraOreProbability**: The probability, extra ores will drop, once a player breaks a block.    
 **maxExtraOre**: The maximum amount of dropped extra ores.    
 **hasteLevel**: The level of haste effect a player gets, whenever he attempts to break a mining block.     
-**commands**: Commands that will be called, when the player levels up to this level.    
-**rewards**: rewards need to be structured like the following and separated by a comma. The minimum information provided about a reward is the type. The type has to be one out of [this list.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+(since 1.1.0) **commands**: Commands that will be called, when the player levels up to this level.    
+(since 1.1.0) **rewards**: rewards need to be structured like the following and separated by a comma. The minimum information provided about a reward is the type. The type has to be one out of [this list.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 ```json
       {
         "type": "DIAMOND",
