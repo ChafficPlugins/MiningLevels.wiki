@@ -27,15 +27,24 @@ A level is defined as follows:
 ```
 Persons who know json should understand this relatively easily. All others should always copy the inner object in the braces and adapt it.    
 ## Properties  
-**name**: The display name of each level.    
-**ordinal**: The number of the level. Starting at zero. Means that level 1 is ordinal: 0.    
-**nextLevelXP**: XP needed to reach the next level.    
-**instantBreakProbability**: The probability, a player at this level, will break a block instantly.    
-**extraOreProbability**: The probability, extra ores will drop, once a player breaks a block.    
-**maxExtraOre**: The maximum amount of dropped extra ores.    
-**hasteLevel**: The level of haste effect a player gets, whenever he attempts to break a mining block.     
-(since 1.1.0) **commands**: Commands that will be called, when the player levels up to this level.    
-(since 1.1.0) **rewards**: rewards need to be structured like the following and separated by a comma. The minimum information provided about a reward is the type. The type has to be one out of [this list.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+### name
+The display name of each level.    
+### ordinal
+The number of the level. Starting at zero. Means that level 1 is ordinal: 0.    
+### nextLevelXP
+XP needed to reach the next level.    
+### instantBreakProbability
+The probability, a player at this level, will break a block instantly.    
+### extraOreProbability
+The probability, extra ores will drop, once a player breaks a block.    
+### maxExtraOre
+The maximum amount of dropped extra ores.    
+### hasteLevel
+The level of haste effect a player gets, whenever he attempts to break a mining block.     
+### commands
+(since 1.1.0)Commands that will be called, when the player levels up to this level.    
+### rewards
+(since 1.1.0)rewards need to be structured like the following and separated by a comma. The minimum information provided about a reward is the type. The type has to be one out of [this list.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 ```json
       {
         "type": "DIAMOND",
