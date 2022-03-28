@@ -1,6 +1,6 @@
 ## Options
 ### levelup_sound
-(since 1.1.2) The sound that plays, whenever a player levels up. Has to be one from [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
+(since 1.1.1) The sound that plays, whenever a player levels up. Has to be one from [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
 ### max_level_xp_drops
 (since 1.1.2) Decides if a player will gain xp even though he has reached the highest level. Can be `true` or `false`.
 ### level_with_player_placed_blocks
