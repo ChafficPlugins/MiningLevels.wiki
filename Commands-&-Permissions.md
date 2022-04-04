@@ -14,7 +14,11 @@ Permission: mininglevels.setxp
     
 **/ml level <player>**    
 Desc: Shows the mining level of a player    
-Permission: mininglevels.level      
+Permission: mininglevels.level  
+
+**/ml leaderboard**
+Desc: Shows the five highest level players
+Permission: mininglevels.leaderboard    
     
 **/ml or /ml self**    
 Desc: Shows your mining level and mining xp    
