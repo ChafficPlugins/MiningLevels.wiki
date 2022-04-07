@@ -14,3 +14,11 @@ Replaces with the current probability to break a mining block instantly.
 Replaces with the maximum amount of dropped extra ores.
 ## %ml_haste_level%
 Replaces with the haste level applied to the player while mining.
+## %ml_rank%
+Replaces with the rank of a player in the leaderboard.
+## %ml_rank_1_name%
+Replaces with the name of the first placed player. _1 can be replaced by any other number._
+## %ml_rank_1_xp%
+Replaces with the xp amount of the first placed player. _1 can be replaced by any other number._
+## %ml_rank_1_level%
+Replaces with the level of the first placed player. _1 can be replaced by any other number._
