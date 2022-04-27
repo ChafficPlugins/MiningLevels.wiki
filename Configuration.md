@@ -3,6 +3,8 @@
 The sound that plays, whenever a player levels up. Has to be one from [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
 ### max_level_xp_drops
 Decides if a player will gain xp even though he has reached the highest level. Can be `true` or `false`.
+### destroy_mining_blocks_on_explode
+Decides if MiningBlocks with a higher level than the player can get destroyed in a tnt explosion initiated by the player.
 ### level_with
 #### player_placed_blocks
 Decides if a player can earn xp by breaking blocks he or another player has placed. Can be `true` or `false`.
