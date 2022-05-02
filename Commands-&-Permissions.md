@@ -42,3 +42,8 @@ Permission: mininglevels.reload
 **/ml info**    
 Desc: Shows some information about MiningLevels    
 Permission: none  
+
+## Other permissions
+
+**mininglevels.debug**
+Desc: If a player has this permission, he will receive debug messages, if admin.debug is set to true in the config.yml.
