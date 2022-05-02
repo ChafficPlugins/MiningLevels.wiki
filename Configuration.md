@@ -1,4 +1,9 @@
 ## Options
+### admin
+#### debug
+If this is enabled all admins and all players with the permission `mininglevels.debug` will receive debug messages for plugin events they are involved in.
+### destroy_mining_blocks_on_explode
+This decides if players can destroy blocks that require a higher level with tnt explosions.
 ### levelup_sound
 The sound that plays, whenever a player levels up. Has to be one from [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
 ### max_level_xp_drops
@@ -19,6 +24,9 @@ Decides for which items a player will get mining effects, if he uses them to min
 
 ## Default
 ```Yaml
+admin:
+  debug: false
+destroy_mining_blocks_on_explode: false
 levelup_sound: ENTITY_PLAYER_LEVELUP
 max_level_xp_drops: false
 level_with:
