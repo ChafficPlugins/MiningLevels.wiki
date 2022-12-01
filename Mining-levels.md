@@ -46,7 +46,7 @@ The level of haste effect a player gets, whenever he attempts to break a mining 
 (since 1.2.9)Commands can be called by the console with the prefix "console:" or by the player with the prefix "player:".
 ```json
     "commands": [
-      "console:op %ml_player_name%"
+      "console:op %ml_player_name%",
       "player:say Hey guys I %ml_player_name reached %ml_level% in Mining!"
     ],
 ```    
