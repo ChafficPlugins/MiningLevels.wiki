@@ -1,5 +1,5 @@
 In MiningLevels, players level up by mining blocks to gain XP. The levels are defined in the `config/levels.json` file and must be in sorted order. So from the first to the last level.    
-**You should always use the ingame [block editor](https://github.com/ChafficPlugins/MiningLevels/wiki/Commands-%26-Permissions/_edit#editor-commands) to edit levels.**
+**You should always use the ingame [level editor](https://github.com/ChafficPlugins/MiningLevels/wiki/Commands-%26-Permissions/_edit#editor-commands) to edit levels.**
 
 ## General structure
 A level is defined as follows:
