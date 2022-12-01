@@ -47,7 +47,7 @@ The level of haste effect a player gets, whenever he attempts to break a mining 
 ```json
     "commands": [
       "console:op %ml_player_name%"
-      "player:say Hey guys I %ml_player_name reached %ml_level% in Mining!
+      "player:say Hey guys I %ml_player_name reached %ml_level% in Mining!"
     ],
 ```    
 ### rewards
