@@ -43,6 +43,13 @@ The maximum amount of dropped extra ores.
 The level of haste effect a player gets, whenever he attempts to break a mining block.     
 ### commands
 (since 1.1.0)Commands that will be called, when the player levels up to this level.    
+(since 1.2.9)Commands can be called by the console with the prefix "console:" or by the player with the prefix "player:".
+```json
+    "commands": [
+      "console:op %ml_player_name%"
+      "player:say Hey guys I %ml_player_name reached %ml_level% in Mining!
+    ],
+```    
 ### rewards
 (since 1.1.0)rewards need to be structured like the following and separated by a comma. The minimum information provided about a reward is the type. The type has to be one out of [this list.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 ```json
@@ -64,7 +71,7 @@ To add a new mining level, just add a new element as shown in the following.
     "maxExtraOre": 0.0,
     "hasteLevel": 0,
     "commands": [
-      "say wow, next level :)"
+      "console:say wow, next level :)"
     ],
     "rewards": [
       {
