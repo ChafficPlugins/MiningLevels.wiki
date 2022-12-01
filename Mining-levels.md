@@ -42,6 +42,7 @@ The maximum amount of dropped extra ores.
 ### hasteLevel
 The level of haste effect a player gets, whenever he attempts to break a mining block.     
 ### commands
+This requires PlaceholderAPI to be installed!!!    
 (since 1.1.0)Commands that will be called, when the player levels up to this level.    
 (since 1.2.9)Commands can be called by the console with the prefix "console:" or by the player with the prefix "player:".
 ```json
